@@ -273,7 +273,7 @@ const Footer = () => {
             <p className="footer-col-label">Get in touch</p>
             <div className="footer-contact-item">
               <span className="footer-contact-label">Email</span>
-              <a href="mailto:om@example.com" className="footer-contact-value">om@example.com</a>
+              <a href="mailto:ommuddapur7@gmail.com" className="footer-contact-value">ommuddapur7@gmail.com</a>
             </div>
             <div className="footer-contact-item">
               <span className="footer-contact-label">Location</span>

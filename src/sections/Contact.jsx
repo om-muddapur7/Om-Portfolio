@@ -55,8 +55,8 @@ export default function ContactSection() {
         </svg>
       ),
       label: "Email",
-      value: "om@example.com",
-      href: "mailto:om@example.com",
+      value: "ommuddapur7@gmail.com",
+      href: "mailto:ommuddapur7@gmail.com",
     },
     {
       icon: (
@@ -364,7 +364,7 @@ export default function ContactSection() {
                   </div>
                   <div className="form-group">
                     <label className="form-label">Email Address</label>
-                    <input className="form-input" name="email" type="email" placeholder="om@example.com" value={form.email} onChange={handleChange} required />
+                    <input className="form-input" name="email" type="email" placeholder="ommuddapur7@gmail.com" value={form.email} onChange={handleChange} required />
                   </div>
                 </div>
                 <div className="form-group">
