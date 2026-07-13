@@ -113,6 +113,29 @@ export default function ProjectsSection() {
 			featured: true,
 			preview: "/coding-platform.png",
 		},
+		{
+			tag: "AI SaaS",
+			title: "AI Nest",
+			desc: "An all-in-one AI platform featuring tools like AI Article Writer, Blog Title Generator, Image Generator, Background Remover, Resume Reviewer, and more. Built with secure authentication, PostgreSQL, Prisma ORM, and AI APIs to deliver a fast, modern productivity experience.",
+			tech: [
+				"React",
+				"Node.js",
+				"Express.js",
+				"PostgreSQL",
+				"Prisma ORM",
+				"Neon",
+				"Clerk",
+				"Google Gemini API",
+				"Tailwind CSS",
+				"Axios",
+				"React Router",
+			],
+			color: "#7c3aed",
+			link: "https://ai-nest-01.vercel.app",
+			repo: "https://github.com/om-muddapur7/AI_Nest",
+			featured: true,
+			preview: "/ai-nest.png",
+		},
 	];
 
 	// SVG card illustrations
