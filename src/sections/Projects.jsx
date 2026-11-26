@@ -20,6 +20,26 @@ export default function ProjectsSection() {
 		},
 
 		{
+		    tag: "Full Stack",
+		    title: "RepoPlay",
+		    desc: "A full-stack SaaS platform that transforms public GitHub repositories into interactive browser-based previews, enabling users to explore compatible frontend projects without cloning repositories or installing dependencies. Features sandboxed execution, temporary preview sessions, project history, and subscription management.",
+		    tech: [
+		        "Next.js",
+		        "TypeScript",
+		        "Tailwind CSS",
+		        "esbuild",
+		        "WebAssembly",
+		        "GitHub API",
+		        "Clerk",
+		    ],
+		    color: "#8b5cf6",
+		    link: "https://repo-play.vercel.app/", // Add deployed RepoPlay URL
+		    repo: "https://github.com/om-muddapur7/RepoPlay",
+		    featured: true,
+		    preview: "/repoplay.png",
+		},
+
+		{
 			tag: "Full Stack",
 			title: "Trackly",
 			desc: "A modern task management application designed to simplify productivity with an intuitive interface. Users can create, organize, update, and track tasks efficiently through a fast, responsive, and clean user experience.",
