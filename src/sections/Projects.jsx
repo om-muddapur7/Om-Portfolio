@@ -111,6 +111,16 @@ export default function ProjectsSection() {
 			featured: false,
 		},
 		{
+			  tag: "Full Stack",
+			  title: "RaceType",
+			  desc: "A real-time multiplayer typing racer where every correct keystroke moves your car forward. Practice against bots, join Quick Match, or invite friends to a private room. Track live WPM and accuracy, and compete in seasonal rankings.",
+			  tech: ["HTML5", "CSS3", "JavaScript", "Node.js", "Server-Sent Events"],
+			  color: "#FFAE5A",
+			  link: "#",
+			  repo: "https://github.com/om-muddapur7/RaceType",
+			  featured: true,
+		},
+		{
 			tag: "Full Stack",
 			title: "Online Coding Platform",
 			desc: "A LeetCode-inspired online coding platform that allows users to write, compile, and execute C++, JavaScript, and Python code in real time. Built with a Redis-powered job queue, background workers, Prisma ORM, and PostgreSQL for asynchronous code execution and submission tracking.",
