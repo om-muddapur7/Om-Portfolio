@@ -118,7 +118,7 @@ export default function ProjectsSection() {
 			  color: "#FFAE5A",
 			  link: "#",
 			  repo: "https://github.com/om-muddapur7/RaceType",
-			  featured: true,
+			  featured: false,
 		},
 		{
 			tag: "Full Stack",
