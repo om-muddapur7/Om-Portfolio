@@ -138,7 +138,7 @@ export default function ProjectsSection() {
 				"shadcn/ui",
 			],
 			color: "#2563eb",
-			link: "https://coding-platform-backend-l34mb27ih-oms-projects-f00e612e.vercel.app/",
+			link: "https://coding-platform-backend-ruby.vercel.app/",
 			repo: "https://github.com/om-muddapur7/Coding-platform",
 			featured: true,
 			preview: "/coding-platform.png",
