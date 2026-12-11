@@ -169,7 +169,7 @@ export default function ProjectsSection() {
 		{
 			tag: "AI SaaS",
 			title: "TraceTogether",
-			desc: "A shared AI coding and debugging workspace for two developers. Import project files, follow live AI responses, and hand off control without losing context. Review proposed edits, restore file versions, and export the workspace as a ZIP. Built with Clerk authentication and subscription plans.",
+			desc: "A shared AI coding and debugging workspace for two  developers. Import project files, follow live AI responses, and hand off control without losing context. Review proposed edits, restore file versions, and export the workspace as a ZIP. Built with Clerk authentication and subscription plans.",
 			tech: [
 				"React",
 				"TypeScript",
@@ -185,7 +185,7 @@ export default function ProjectsSection() {
 				"Anthropic API",
 			],
 			color: "#315a42",
-			link: "https://github.com/om-muddapur7/TraceTogether",
+			link: "https://tracetogether-production.up.railway.app/",
 			repo: "https://github.com/om-muddapur7/TraceTogether",
 			featured: true,
 			preview: "/trace-together.png",
