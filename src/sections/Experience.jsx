@@ -9,12 +9,12 @@ export default function Experience() {
         <div className="timeline-header">
           <div>
             <h3>Research Intern</h3>
-            <p className="meta"><strong>University of Borås</strong> · Sweden</p>
+            <p className="meta"><strong>University of Borås, Sweden</strong> · Remote</p>
           </div>
           <p className="timeline-period"><time dateTime="2026-02-02">Feb 2026</time>–<time dateTime="2026-05-31">May 2026</time></p>
         </div>
         <p className="job-summary">Explored applications of ML, deep learning, generative AI and VLA technologies in textile and fashion technology within the Department of Engineering.</p>
-        <div className="links"><a className="project-link" href="/university-of-boras-certificate.png" target="_blank" rel="noreferrer"><svg aria-hidden="true" focusable="false"><use href="#project-demo"></use></svg>View certificate</a></div>
+        
       </article>
     </div>
     <div className="timeline">
