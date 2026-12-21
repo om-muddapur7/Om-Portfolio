@@ -78,6 +78,10 @@ section{padding:100px 0}
 .hero-preview{animation:hero-preview-float 4.35s var(--float-delay) ease-in-out infinite both paused}
 .hero-preview.is-floating{animation-play-state:running}
 @keyframes hero-preview-float{0%,100%{translate:0 0}50%{translate:0 var(--float-height)}}
+@media (prefers-reduced-motion: no-preference){
+  .hero-preview img,.hero-preview-title{animation:hero-preview-swap .45s ease-out both}
+}
+@keyframes hero-preview-swap{from{opacity:.35}to{opacity:1}}
 @media (max-width:900px){
   .hero{grid-template-columns:minmax(0,1fr);gap:24px;min-height:auto;padding:102px 0 44px}
   .hero-copy{grid-column:1}

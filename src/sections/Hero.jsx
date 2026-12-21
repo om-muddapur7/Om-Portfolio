@@ -1,19 +1,49 @@
+import { useEffect, useRef, useState } from 'react';
 import { projects } from '../data/projects.js';
 
 const previews = projects.filter(project => project.featured && project.preview);
-const split = Math.ceil(previews.length / 2);
+const visibleCount = Math.min(6, previews.length);
+const split = Math.ceil(visibleCount / 2);
 
 function PreviewRail({ side, items }) {
   return (
     <div className={'hero-preview-rail hero-preview-rail--' + side}>
-      {items.map(project => (
-        <a key={project.title} className="hero-preview" href={project.demo || project.source}
+      {items.map((project, slot) => (
+        <a key={slot} className="hero-preview" href={project.demo || project.source}
           target="_blank" rel="noreferrer"
           aria-label={'Open ' + project.title + (project.demo ? ' live demo' : ' source') + ' in a new tab'}>
-          <img src={project.preview} alt="" loading="lazy" decoding="async" />
-          <span className="hero-preview-title">{project.shortTitle || project.title}</span>
+          <img key={project.title} src={project.preview} alt="" loading="lazy" decoding="async" />
+          <span key={project.title + "-title"} className="hero-preview-title">{project.shortTitle || project.title}</span>
         </a>
       ))}
+    </div>
+  );
+}
+
+function HeroPreviews() {
+  const container = useRef(null);
+  const [rotation, setRotation] = useState({ order: previews, slot: 0 });
+
+  useEffect(() => {
+    if (previews.length <= visibleCount) return;
+    const timer = window.setInterval(() => {
+      if (document.hidden || container.current?.querySelector('.hero-preview:hover, .hero-preview:focus-within')) return;
+      setRotation(({ order, slot }) => {
+        const next = [...order];
+        const incoming = next.splice(visibleCount, 1)[0];
+        const outgoing = next[slot];
+        next[slot] = incoming;
+        next.push(outgoing);
+        return { order: next, slot: (slot + 1) % visibleCount };
+      });
+    }, 5000);
+    return () => window.clearInterval(timer);
+  }, []);
+
+  return (
+    <div ref={container} className="hero-previews" aria-label="Featured project previews">
+      <PreviewRail side="left" items={rotation.order.slice(0, split)} />
+      <PreviewRail side="right" items={rotation.order.slice(split, visibleCount)} />
     </div>
   );
 }
@@ -40,10 +70,7 @@ export default function Hero() {
         <a className="glass" href="https://x.com/Om7248" target="_blank" rel="noreferrer"><svg aria-hidden="true" focusable="false"><use href="#social-x"></use></svg>X</a>
       </div>
     </div>
-    <div className="hero-previews" aria-label="Featured project previews">
-      <PreviewRail side="left" items={previews.slice(0, split)} />
-      <PreviewRail side="right" items={previews.slice(split)} />
-    </div>
+    <HeroPreviews />
   </header>
   );
 }
