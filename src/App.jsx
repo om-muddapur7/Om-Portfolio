@@ -1,31 +1,32 @@
-import { useState } from 'react'
-import Navbar from './layout/Navbar'
-import Footer from './layout/Footer'
-import Hero from './sections/Hero'
-import About from './sections/About'
-import Projects from './sections/Projects'
-import Experience from './sections/Experience'
-import Testimonials from './sections/Testimonials'
-import Contact from './sections/Contact'
+import { useEffect } from 'react';
+import Navbar from './layout/Navbar.jsx';
+import Footer from './layout/Footer.jsx';
+import IconLibrary from './components/IconLibrary.jsx';
+import Hero from './sections/Hero.jsx';
+import About from './sections/About.jsx';
+import Projects from './sections/Projects.jsx';
+import Experience from './sections/Experience.jsx';
+import Education from './sections/Education.jsx';
+import Contact from './sections/Contact.jsx';
+import { setupPortfolioEffects } from './portfolioEffects.js';
 
-function App() {
+export default function App() {
+  useEffect(setupPortfolioEffects, []);
 
   return (
-    <div className='min-h-screen overflow-x-hidden'>
-        <Navbar />
-
-        <main>
-            <Hero />
-            <About />
-            <Projects />
-            <Experience />
-            {/* <Testimonials /> */}
-            <Contact />
-        </main>
-
-        <Footer />
-    </div>
-  )
+    <>
+      <IconLibrary />
+      <Navbar />
+      <main id="top">
+        <Hero />
+        <About />
+        <Projects />
+        <Experience />
+        <Education />
+        <Contact />
+      </main>
+      <Footer />
+      <canvas className="cursor-particles" aria-hidden="true" hidden />
+    </>
+  );
 }
-
-export default App
