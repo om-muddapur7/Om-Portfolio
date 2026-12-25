@@ -3,7 +3,7 @@ export const projects = [
   {
     "title": "FirstRole",
     "kind": "Developer platform",
-    "description": "Find entry-level tech roles in India, manage applications, and reuse your résumé profile across employer forms.",
+    "description": "Find entry-level tech roles in India, manage and automate applications, and reuse your résumé profile across employer forms.",
     "technologies": [
       "React",
       "TypeScript",
